@@ -11,4 +11,4 @@
   <br>
   <br>
 
-  ![Github Views](https://views.igorkowalczyk.dev/api/badge/rottencupid?style=flat&label=ʚ⠀ິɞ&color=5074e4&labelColor=5074e4&format=short)
+  ![Github Views](https://views.igorkowalczyk.dev/api/badge/rottencupid?style=flat&label=ʚ⠀ິɞ&color=5074e4&labelColor=d5d284&format=short)
